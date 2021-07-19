@@ -13,20 +13,20 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="NML Daq Files" Type="Folder">
-			<Item Name="Get Shared Data Dir.vi" Type="VI" URL="../NML DAQ Files/Get Shared Data Dir/Get Shared Data Dir.vi"/>
+			<Item Name="Get Shared Data Dir.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/Get Shared Data Dir.vi"/>
 			<Item Name="shfolder.dll" Type="Document" URL="shfolder.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
-			<Item Name="SHGetFolderPath Errors.ctl" Type="VI" URL="../NML DAQ Files/Get Shared Data Dir/SHGetFolderPath Errors.ctl"/>
-			<Item Name="SHGetFolderPath Return Error.vi" Type="VI" URL="../NML DAQ Files/Get Shared Data Dir/SHGetFolderPath Return Error.vi"/>
-			<Item Name="SHGetFolderPath.vi" Type="VI" URL="../NML DAQ Files/Get Shared Data Dir/SHGetFolderPath.vi"/>
-			<Item Name="Wait+.vi" Type="VI" URL="../NML DAQ Files/Wait+.vi"/>
+			<Item Name="SHGetFolderPath Errors.ctl" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/SHGetFolderPath Errors.ctl"/>
+			<Item Name="SHGetFolderPath Return Error.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/SHGetFolderPath Return Error.vi"/>
+			<Item Name="SHGetFolderPath.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/SHGetFolderPath.vi"/>
+			<Item Name="Wait+.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Wait+.vi"/>
 		</Item>
 		<Item Name="SCH Data Controls" Type="Folder">
 			<Item Name="Digitizer State Enum.ctl" Type="VI" URL="../SCH Data Controls/Digitizer State Enum.ctl"/>
-			<Item Name="FPGA Configure Parameters.ctl" Type="VI" URL="../SCH Data Controls/FPGA Configure Parameters.ctl"/>
+			<Item Name="FPGA Configure Parameters.ctl" Type="VI" URL="../../SCH Protection LV20/SCH Data Controls/FPGA Configure Parameters.ctl"/>
 			<Item Name="FPGA Magnet Config.ctl" Type="VI" URL="../SCH Data Controls/FPGA Magnet Config.ctl"/>
-			<Item Name="RT System Auth Level.ctl" Type="VI" URL="../SCH Data Controls/RT System Auth Level.ctl"/>
+			<Item Name="RT System Auth Level.ctl" Type="VI" URL="../../SCH Protection LV20/RT Controls/RT System Auth Level.ctl"/>
 			<Item Name="SCH All FXP Data.ctl" Type="VI" URL="../SCH Data Controls/SCH All FXP Data.ctl"/>
 			<Item Name="SCH All Int Data.ctl" Type="VI" URL="../SCH Data Controls/SCH All Int Data.ctl"/>
 			<Item Name="SCH CoWound Volt Array.ctl" Type="VI" URL="../SCH Data Controls/SCH CoWound Volt Array.ctl"/>
@@ -49,7 +49,7 @@
 			<Item Name="SCH Resistive Data.ctl" Type="VI" URL="../SCH Data Controls/SCH Resistive Data.ctl"/>
 			<Item Name="SCH SC Bus Volt Array.ctl" Type="VI" URL="../SCH Data Controls/SCH SC Bus Volt Array.ctl"/>
 			<Item Name="SCH SC Bus Volt.ctl" Type="VI" URL="../SCH Data Controls/SCH SC Bus Volt.ctl"/>
-			<Item Name="Status Info.ctl" Type="VI" URL="../SCH Data Controls/Status Info.ctl"/>
+			<Item Name="Status Info.ctl" Type="VI" URL="../../SCH Protection LV20/RT Controls/Status Info.ctl"/>
 		</Item>
 		<Item Name="SCH Scaling Controls" Type="Folder">
 			<Item Name="SCH CoWound Scale Factor.ctl" Type="VI" URL="../SCH Scaling Controls/SCH CoWound Scale Factor.ctl"/>
@@ -168,6 +168,7 @@
 				<Property Name="App_INI_GUID" Type="Str">{4565BDDC-C81B-4B87-86D8-0F6DC84B18A0}</Property>
 				<Property Name="App_serverConfig.httpPort" Type="Int">8002</Property>
 				<Property Name="App_serverType" Type="Int">1</Property>
+				<Property Name="Bld_autoIncrement" Type="Bool">true</Property>
 				<Property Name="Bld_buildCacheID" Type="Str">{1F7F541C-ECB8-479A-B23A-067592A729F2}</Property>
 				<Property Name="Bld_buildSpecName" Type="Str">SCHMPS Network Client</Property>
 				<Property Name="Bld_excludeInlineSubVIs" Type="Bool">true</Property>
@@ -179,9 +180,9 @@
 				<Property Name="Bld_previewCacheID" Type="Str">{8B357C8E-7031-4AEA-81A8-B941D16B0DFC}</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCH Network Client_SCHMPS Network Client_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">117</Property>
+				<Property Name="Bld_version.build" Type="Int">121</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
-				<Property Name="Bld_version.minor" Type="Int">4</Property>
+				<Property Name="Bld_version.minor" Type="Int">5</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
 				<Property Name="Destination[0].destName" Type="Str">SCHMPS Network Client.app</Property>
 				<Property Name="Destination[0].path" Type="Path">../Builds/SCHMPS Network Client.app</Property>
@@ -192,7 +193,7 @@
 				<Property Name="Destination[1].path" Type="Path">../Builds/SCHMPS Network Client.app/Contents/Resources</Property>
 				<Property Name="Destination[1].path.type" Type="Str">relativeToProject</Property>
 				<Property Name="SourceCount" Type="Int">3</Property>
-				<Property Name="Source[0].itemID" Type="Str">{76E89E76-8C85-4791-9DE2-521C21EF4539}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{4139FADD-C356-4B8A-B39C-C14CBDCF26EB}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/My Computer/SCHMPS Network Client.vi</Property>
