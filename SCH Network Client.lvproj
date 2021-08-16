@@ -86,6 +86,9 @@
 			<Item Name="Multiple wait on listener.vi" Type="VI" URL="../Desktop/Network Handler/Multiple wait on listener.vi"/>
 			<Item Name="Net Client Globals.vi" Type="VI" URL="../SubVIs/Net Client Globals.vi"/>
 			<Item Name="Open Raw Data File.vi" Type="VI" URL="../SubVIs/Open Raw Data File.vi"/>
+			<Item Name="Queue Data Conditional.vi" Type="VI" URL="../SubVIs/Queue Data Conditional.vi"/>
+			<Item Name="Queue RAW Conditional.vi" Type="VI" URL="../SubVIs/Queue RAW Conditional.vi"/>
+			<Item Name="Queue Status Conditional.vi" Type="VI" URL="../SubVIs/Queue Status Conditional.vi"/>
 			<Item Name="Read for Get Command.vi" Type="VI" URL="../SubVIs/Read for Get Command.vi"/>
 			<Item Name="Read Raw 2 File.vi" Type="VI" URL="../SubVIs/Read Raw 2 File.vi"/>
 			<Item Name="Resistive Calculations.vi" Type="VI" URL="../SubVIs/Resistive Calculations.vi"/>
