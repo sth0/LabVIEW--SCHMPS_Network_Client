@@ -16,9 +16,6 @@
 			<Item Name="shfolder.dll" Type="Document" URL="shfolder.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
-			<Item Name="SHGetFolderPath Errors.ctl" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/SHGetFolderPath Errors.ctl"/>
-			<Item Name="SHGetFolderPath Return Error.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/SHGetFolderPath Return Error.vi"/>
-			<Item Name="SHGetFolderPath.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/SHGetFolderPath.vi"/>
 			<Item Name="Wait+.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Wait+.vi"/>
 		</Item>
 		<Item Name="SCH Data Controls" Type="Folder">
@@ -183,6 +180,7 @@
 			</Item>
 			<Item Name="FPGA Configure Parameters.ctl" Type="VI" URL="../../SCH Protection/SCH Data Controls/FPGA Configure Parameters.ctl"/>
 			<Item Name="Get Shared Data Dir.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/Get Shared Data Dir.vi"/>
+			<Item Name="Get Windows Shared Path.lvlib" Type="Library" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/Get Windows Shared Path.lvlib"/>
 			<Item Name="RT System Auth Level.ctl" Type="VI" URL="../../SCH Protection/RT Controls/RT System Auth Level.ctl"/>
 			<Item Name="Status Info.ctl" Type="VI" URL="../../SCH Protection/RT Controls/Status Info.ctl"/>
 		</Item>
