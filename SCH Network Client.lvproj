@@ -1,5 +1,5 @@
 ﻿<?xml version='1.0' encoding='UTF-8'?>
-<Project Type="Project" LVVersion="20008000">
+<Project Type="Project" LVVersion="21008000">
 	<Item Name="My Computer" Type="My Computer">
 		<Property Name="CCSymbols" Type="Str"></Property>
 		<Property Name="NI.SortType" Type="Int">1</Property>
@@ -13,20 +13,17 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="NML Daq Files" Type="Folder">
-			<Item Name="Get Shared Data Dir.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/Get Shared Data Dir.vi"/>
 			<Item Name="shfolder.dll" Type="Document" URL="shfolder.dll">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
-			<Item Name="SHGetFolderPath Errors.ctl" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/SHGetFolderPath Errors.ctl"/>
-			<Item Name="SHGetFolderPath Return Error.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/SHGetFolderPath Return Error.vi"/>
-			<Item Name="SHGetFolderPath.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Get Shared Data Dir/SHGetFolderPath.vi"/>
-			<Item Name="Wait+.vi" Type="VI" URL="../../NML Data Acquisition LV20/Sub VIs/Wait+.vi"/>
+			<Item Name="SHGetFolderPath Errors.ctl" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/SHGetFolderPath Errors.ctl"/>
+			<Item Name="SHGetFolderPath Return Error.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/SHGetFolderPath Return Error.vi"/>
+			<Item Name="SHGetFolderPath.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/SHGetFolderPath.vi"/>
+			<Item Name="Wait+.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Wait+.vi"/>
 		</Item>
 		<Item Name="SCH Data Controls" Type="Folder">
 			<Item Name="Digitizer State Enum.ctl" Type="VI" URL="../SCH Data Controls/Digitizer State Enum.ctl"/>
-			<Item Name="FPGA Configure Parameters.ctl" Type="VI" URL="../../SCH Protection LV20/SCH Data Controls/FPGA Configure Parameters.ctl"/>
 			<Item Name="FPGA Magnet Config.ctl" Type="VI" URL="../SCH Data Controls/FPGA Magnet Config.ctl"/>
-			<Item Name="RT System Auth Level.ctl" Type="VI" URL="../../SCH Protection LV20/RT Controls/RT System Auth Level.ctl"/>
 			<Item Name="SCH All FXP Data.ctl" Type="VI" URL="../SCH Data Controls/SCH All FXP Data.ctl"/>
 			<Item Name="SCH All Int Data.ctl" Type="VI" URL="../SCH Data Controls/SCH All Int Data.ctl"/>
 			<Item Name="SCH CoWound Volt Array.ctl" Type="VI" URL="../SCH Data Controls/SCH CoWound Volt Array.ctl"/>
@@ -49,7 +46,6 @@
 			<Item Name="SCH Resistive Data.ctl" Type="VI" URL="../SCH Data Controls/SCH Resistive Data.ctl"/>
 			<Item Name="SCH SC Bus Volt Array.ctl" Type="VI" URL="../SCH Data Controls/SCH SC Bus Volt Array.ctl"/>
 			<Item Name="SCH SC Bus Volt.ctl" Type="VI" URL="../SCH Data Controls/SCH SC Bus Volt.ctl"/>
-			<Item Name="Status Info.ctl" Type="VI" URL="../../SCH Protection LV20/RT Controls/Status Info.ctl"/>
 		</Item>
 		<Item Name="SCH Scaling Controls" Type="Folder">
 			<Item Name="SCH CoWound Scale Factor.ctl" Type="VI" URL="../SCH Scaling Controls/SCH CoWound Scale Factor.ctl"/>
@@ -148,8 +144,6 @@
 				<Item Name="CFStringRef.ctl" Type="VI" URL="/&lt;vilib&gt;/Platform/CFString.llb/CFStringRef.ctl"/>
 				<Item Name="CFURLCopyFileSystemPath.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLCopyFileSystemPath.vi"/>
 				<Item Name="CFURLCreateWithFileSystemPath.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLCreateWithFileSystemPath.vi"/>
-				<Item Name="CFURLCreateWithString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLCreateWithString.vi"/>
-				<Item Name="CFURLGetString.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLGetString.vi"/>
 				<Item Name="CFURLRef.ctl" Type="VI" URL="/&lt;vilib&gt;/Platform/CFURL.llb/CFURLRef.ctl"/>
 				<Item Name="Check if File or Folder Exists.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/libraryn.llb/Check if File or Folder Exists.vi"/>
 				<Item Name="Clear Errors.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Clear Errors.vi"/>
@@ -157,7 +151,6 @@
 				<Item Name="Escape Characters for HTTP.vi" Type="VI" URL="/&lt;vilib&gt;/printing/PathToURL.llb/Escape Characters for HTTP.vi"/>
 				<Item Name="ex_CorrectErrorChain.vi" Type="VI" URL="/&lt;vilib&gt;/express/express shared/ex_CorrectErrorChain.vi"/>
 				<Item Name="FileVersionInfo.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/fileVersionInfo.llb/FileVersionInfo.vi"/>
-				<Item Name="InternetConfigLaunchURL.vi" Type="VI" URL="/&lt;vilib&gt;/Platform/browser.llb/InternetConfigLaunchURL.vi"/>
 				<Item Name="LVOffsetAndMultiplierTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVOffsetAndMultiplierTypeDef.ctl"/>
 				<Item Name="LVPointTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVPointTypeDef.ctl"/>
 				<Item Name="LVRectTypeDef.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVRectTypeDef.ctl"/>
@@ -185,15 +178,13 @@
 				<Item Name="Trim Whitespace.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Trim Whitespace.vi"/>
 				<Item Name="whitespace.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/whitespace.ctl"/>
 			</Item>
-			<Item Name="ApplicationServices.framework" Type="Document" URL="ApplicationServices.framework">
-				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
-			</Item>
-			<Item Name="Carbon.framework" Type="Document" URL="Carbon.framework">
-				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
-			</Item>
 			<Item Name="CoreFoundation.framework" Type="Document" URL="CoreFoundation.framework">
 				<Property Name="NI.PreserveRelativePath" Type="Bool">true</Property>
 			</Item>
+			<Item Name="FPGA Configure Parameters.ctl" Type="VI" URL="../../SCH Protection/SCH Data Controls/FPGA Configure Parameters.ctl"/>
+			<Item Name="Get Shared Data Dir.vi" Type="VI" URL="../../NML Data Acquisition/Sub VIs/Get Shared Data Dir/Get Shared Data Dir.vi"/>
+			<Item Name="RT System Auth Level.ctl" Type="VI" URL="../../SCH Protection/RT Controls/RT System Auth Level.ctl"/>
+			<Item Name="Status Info.ctl" Type="VI" URL="../../SCH Protection/RT Controls/Status Info.ctl"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="SCHMPS Network Client" Type="EXE">
@@ -214,7 +205,7 @@
 				<Property Name="Bld_previewCacheID" Type="Str">{8B357C8E-7031-4AEA-81A8-B941D16B0DFC}</Property>
 				<Property Name="Bld_userLogFile" Type="Path">../Builds/SCH Network Client_SCHMPS Network Client_log.txt</Property>
 				<Property Name="Bld_userLogFile.pathType" Type="Str">relativeToProject</Property>
-				<Property Name="Bld_version.build" Type="Int">126</Property>
+				<Property Name="Bld_version.build" Type="Int">127</Property>
 				<Property Name="Bld_version.major" Type="Int">2</Property>
 				<Property Name="Bld_version.minor" Type="Int">5</Property>
 				<Property Name="Bld_version.patch" Type="Int">1</Property>
